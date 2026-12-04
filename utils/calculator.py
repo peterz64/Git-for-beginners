@@ -11,3 +11,7 @@ def divide_nums(a, b):
 def subtract_nums(a, b):
     """Returns the difference of two numbers."""
     return a - b
+
+def power(a,b):
+    """Returns the power of a number."""
+    return a ** b
