@@ -8,3 +8,6 @@ def divide_nums(a, b):
         raise ValueError("Cannot divide by zero.")
     return a / b
     
+def subtract_nums(a, b):
+    """Returns the difference of two numbers."""
+    return a - b
