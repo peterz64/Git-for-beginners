@@ -15,3 +15,7 @@ def subtract_nums(a, b):
 def power(a,b):
     """Returns the power of a number."""
     return a ** b
+    
+def multiply_nums(a, b):
+    """Returns the product of two numbers."""
+    return a * b
