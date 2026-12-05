@@ -1,3 +1,4 @@
+"""This module contains basic mathematical operations."""
 def add_nums(a, b) :
     """Returns the sum of a and b."""
     return a + b
