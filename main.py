@@ -5,4 +5,5 @@ if __name__ == "__main__":
     print("division: ", divide_nums(5, 3))
     print("subtraction: ", subtract_nums(5, 3))
     print("power: ", power(2, 3))
-    print("multiplication: ", multiply_nums(5, 3))
+    print("multiplication: ", multiply_nums(2, 3))
+
